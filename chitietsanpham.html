@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phúc Minh Food - Chi Tiết Sản Phẩm</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Slick Slider CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" type="text/css"
+        href="css/slick-theme.css" />
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .short-hero {
+            height: auto !important;
+            min-height: 250px;
+            padding-bottom: 20px;
+        }
+
+        .short-hero .hero-slider {
+            display: none;
+        }
+
+        .short-hero .header {
+            position: relative;
+            background-image: url('images/banner.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .page-header-section {
+            background-color: #113414;
+        }
+
+        .breadcrumb-wrapper {
+            text-align: left;
+            padding: 20px 15px 15px 0;
+            font-size: 14px;
+        }
+
+        .breadcrumb-wrapper a,
+        .breadcrumb-wrapper .separator {
+            color: #b0b0b0;
+            text-decoration: none;
+            margin: 0 5px 0 0;
+        }
+
+        .breadcrumb-wrapper a:hover {
+            color: var(--gold);
+        }
+
+        .breadcrumb-wrapper span.current {
+            color: #fff;
+            margin: 0 5px;
+        }
+
+        /* Nav Dropdown for Sản phẩm */
+        .nav-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #f6c87f;
+            /* Vàng nghệ */
+            min-width: 220px;
+            border-radius: 4px;
+            z-index: 100;
+            padding: 10px 0;
+            display: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            text-align: left;
+            margin-top: 10px;
+        }
+
+        .nav-dropdown::after {
+            content: "";
+            position: absolute;
+            top: -15px;
+            left: 0;
+            width: 100%;
+            height: 15px;
+            background: transparent;
+        }
+
+        .nav-dropdown::before {
+            content: "";
+            position: absolute;
+            top: -10px;
+            left: 30px;
+            border-width: 0 10px 10px 10px;
+            border-style: solid;
+            border-color: transparent transparent #f6c87f transparent;
+        }
+
+        .has-desktop-dropdown:hover .nav-dropdown {
+            display: block;
+        }
+
+        .nav-dropdown li {
+            width: 100%;
+            height: auto;
+        }
+
+        .nav-dropdown a {
+            color: #9b5a19 !important;
+            /* Màu nâu chữ */
+            text-transform: none !important;
+            font-size: 14px !important;
+            font-weight: 500 !important;
+            padding: 8px 20px !important;
+            display: block;
+        }
+
+        .nav-dropdown a:hover {
+            color: #fff !important;
+            background-color: transparent !important;
+        }
+
+        .nav-dropdown a::after,
+        .nav-dropdown a::before {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION VỚI SLIDER BÊN DƯỚI -->
+        <!-- HERO SECTION VỚI SLIDER BÊN DƯỚI -->
+        <!-- HERO SECTION VỚI SLIDER BÊN DƯỚI -->
+    <div class="hero-section short-hero">
+        <div class="hero-slider" style="display: none;">
+            <div class="slide" style="background-image: url('images/banner.png');"></div>
+        </div>
+        <!-- OVERLAY HEADER -->
+        <header class="header">
+            <!-- Mobile Header Top Bar -->
+            <div class="mobile-header">
+                <div class="mobile-logo-wrap">
+                    <a href="index.html"><img src="images/logo.png" alt="Phúc Minh Food" class="main-logo-mobile"></a>
+                </div>
+                <div class="mobile-actions">
+                    <a href="giohang.html" class="mobile-cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="mobile-cart-badge">2</span>
+                    </a>
+                    <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+
+            <!-- Desktop TOP BAR -->
+            <div class="top-bar desktop-only">
+                <div class="container top-bar-flex">
+                    <div class="top-links">
+                        <a href="taotaikhoan.html">Đăng nhập</a> | <a href="taotaikhoan.html">Đăng ký</a>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOGO AREA (Bỏ nền đỏ) -->
+            <div class="logo-area desktop-only">
+                <div class="container" style="text-align: center;">
+                    <a href="index.html"><img src="images/logo.png" alt="Phúc Minh Food" class="main-logo"></a>
+                </div>
+            </div>
+        </header>
+    </div>
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <ul class="nav-links"><li><a href="index.html">TRANG CHỦ</a></li><li><a href="gioithieu.html">GIỚI THIỆU</a></li><li class="has-desktop-dropdown"><a href="sanpham.html">SẢN PHẨM <i class="fas fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a><ul class="nav-dropdown"><li><a href="sanpham.html">Giò chả nghệ thuật</a></li><li><a href="sanpham.html">Set tuyển chọn</a></li><li><a href="sanpham.html">Set mâm lễ</a></li><li><a href="sanpham.html">Giò chả truyền thống</a></li><li><a href="sanpham.html">Các loại nem</a></li><li><a href="sanpham.html">Món ăn truyền thống</a></li></ul></li><li><a href="hoptac.html">HỢP TÁC</a></li><li><a href="tintuc.html">TIN TỨC</a></li><li><a href="video.html">VIDEO</a></li><li><a href="lienhe.html">LIÊN HỆ</a></li></ul>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm sản phẩm...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <a href="giohang.html" class="cart-menu-item">
+                    <div class="cart-icon-wrapper">
+                        <i class="fas fa-shopping-cart cart-icon"></i>
+                        <span class="cart-badge">2</span>
+                    </div>
+                    <span class="cart-text">Giỏ hàng</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PRODUCT DETAILS BLOCK VỚI NỀN LÁ CHUỐI -->
+    <div class="product-details-bg" id="product-detail-top">
+        <div class="container">
+            <div class="breadcrumb-wrapper">
+                <a href="index.html">Trang chủ</a> <span class="separator">></span> <a href="sanpham.html">Sản phẩm</a>
+                <span class="separator">></span> <span class="current">Giò chả nghệ thuật</span>
+            </div>
+
+            <div class="product-detail-layout">
+                <!-- Gallery bên trái -->
+                <div class="pd-gallery-col">
+                    <div class="pd-thumbnails" id="pd-thumbs">
+                        <div class="thumb-item active" data-index="0"><img src="images/sanphamD1.png" alt="thumb 1">
+                            <div class="play-overlay"><i class="fas fa-play"></i></div>
+                        </div>
+                        <div class="thumb-item" data-index="1"><img src="images/sanpham1.webp" alt="thumb 2"></div>
+                        <div class="thumb-item" data-index="2"><img src="images/sanpham2.jpg" alt="thumb 3"></div>
+                        <div class="thumb-item" data-index="3"><img src="images/sanpham3.jpg" alt="thumb 4"></div>
+                        <div class="thumb-item" data-index="4"><img src="images/sanpham4.webp" alt="thumb 5"></div>
+                        <div class="thumb-item" data-index="5"><img src="images/sanphamD1.png" alt="thumb 6"></div>
+                    </div>
+                    <div class="pd-main-image-wrap">
+                        <button class="nav-arrow left"><i class="fas fa-chevron-left"></i></button>
+                        <a href="images/sanphamD1.png" data-fancybox="gallery" id="main-img-link">
+                            <img src="images/sanphamD1.png" alt="GIÒ LỤA HÌNH HOA SEN" class="pd-main-img"
+                                id="main-img-display">
+                        </a>
+                        <button class="nav-arrow right"><i class="fas fa-chevron-right"></i></button>
+                        <div class="pd-img-count">1/6</div>
+                    </div>
+                </div>
+
+                <!-- Info bên phải -->
+                <div class="pd-info-col">
+                    <h1 class="pd-title">GIÒ LỤA HÌNH HOA SEN</h1>
+                    <div class="pd-price-row">
+                        <span class="pd-price">130.000 đ</span>
+                    </div>
+
+                    <div class="pd-badges-rating">
+                        <div class="pd-badge">TẶNG KÈM KIT TEST THỬ HÀN THE</div>
+                        <div class="pd-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>4 đánh giá</span>
+                        </div>
+                    </div>
+
+                    <p class="pd-desc">Sản phẩm lần đầu tiên tại Việt Nam với tạo hình hoa sen, giò lụa được làm từ
+                        những thớ thịt tươi ngon của lợn mới trưởng thành, chất lượng cao nhất, kết hợp giữa truyền
+                        thống và nghệ thuật.</p>
+
+                    <div class="pd-options">
+                        <div class="pd-option-group">
+                            <label>Trọng lượng</label>
+                            <div class="custom-select-wrap">
+                                <select class="pd-select">
+                                    <option>280g</option>
+                                    <option>500g</option>
+                                    <option>1kg</option>
+                                </select>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </div>
+                        <div class="pd-option-group">
+                            <label>Số lượng</label>
+                            <div class="qty-selector">
+                                <button class="qty-btn"><i class="fas fa-minus"></i></button>
+                                <input type="text" class="qty-input" value="2" readonly>
+                                <button class="qty-btn"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="pd-add-to-cart-large">THÊM VÀO GIỎ HÀNG</button>
+
+                    <div class="pd-guarantees-box">
+                        <div class="pd-g-title"><span>PHÚC MINH FOOD CAM KẾT</span></div>
+                        <div class="pd-g-grid">
+                            <div class="pd-g-item"><img src="images/camket1.png" alt="An Toàn" style="width: 20px; vertical-align: middle; margin-right: 8px;"> An Toàn Tuyệt Đối</div>
+                            <div class="pd-g-item"><img src="images/camket3.png" alt="Thịt Tươi" style="width: 20px; vertical-align: middle; margin-right: 8px;"> Thịt Tươi Mỗi Ngày</div>
+                            <div class="pd-g-item"><img src="images/camket2.png" alt="Không Hàn The" style="width: 20px; vertical-align: middle; margin-right: 8px;"> Không Hàn The</div>
+                            <div class="pd-g-item"><img src="images/camket5.png" alt="Nguồn Gốc" style="width: 20px; vertical-align: middle; margin-right: 8px;"> Nguồn Gốc Minh Bạch</div>
+                        </div>
+                        <div class="pd-freeship">
+                            <i class="fas fa-truck"></i> Miễn phí ship <span>cho đơn hàng trên 1.000.000đ (Không quá
+                                50.000đ)</span>
+                            <a href="lienhe.html" class="policy-link">Xem chính sách hỗ trợ ship</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div> <!-- /product-details-bg -->
+
+    <!-- PATTERN DIVIDER -->
+    <div class="pattern-divider"></div>
+
+    <!-- GỢI Ý XEM THÊM SECTION -->
+    <div class="suggested-products-section">
+        <div class="container">
+            <div class="suggested-wrapper">
+                <div class="suggested-title-col">
+                    <h3>GỢI Ý<br>XEM THÊM</h3>
+                </div>
+                <div class="suggested-slider-col">
+                    <button class="suggest-prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="suggested-slider" id="suggestedSlider">
+                        <!-- Product 1 -->
+                        <div>
+                            <div class="suggest-card active-suggest">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanphamD1.png" alt="Giò hoa sen">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Giò lụa hình hoa sen</h4>
+                                    <div class="price">130.000 đ</div>
+                                    <button class="cart-btn-small active-btn"><i
+                                            class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 2 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanpham1.webp" alt="Giò lụa truyền thống">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Giò lụa truyền thống</h4>
+                                    <div class="price">95.000 đ</div>
+                                    <button class="cart-btn-small"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 3 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanpham2.jpg" alt="Chả quế">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Chả quế thượng hạng</h4>
+                                    <div class="price">120.000 đ</div>
+                                    <button class="cart-btn-small"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 4 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanpham3.jpg" alt="Nem chua">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Nem chua Thanh Hoá</h4>
+                                    <div class="price">85.000 đ</div>
+                                    <button class="cart-btn-small"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 5 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanpham4.webp" alt="Giò bò">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Giò bò Đức Phúc</h4>
+                                    <div class="price">150.000 đ</div>
+                                    <button class="cart-btn-small"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 6 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanphamD1.png" alt="Giò thủ">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Giò thủ truyền thống</h4>
+                                    <div class="price">110.000 đ</div>
+                                    <button class="cart-btn-small"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="suggest-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHI TIẾT SẢN PHẨM MÔ TẢ -->
+    <div class="product-full-desc-section">
+        <div class="container">
+            <h2 class="desc-heading">CHI TIẾT SẢN PHẨM</h2>
+            <div style="text-align: center; margin-top: -20px; margin-bottom: 30px;"><img
+                    src="images/Line hoa van.png" style="height: 15px; opacity: 0.6;" alt="divider"></div>
+            <div class="desc-content">
+                <p>Giò lụa hình hoa sen Phúc Minh là sản phẩm sáng tạo độc đáo, lần đầu tiên xuất hiện tại Việt Nam, kết
+                    hợp hài hòa giữa nghệ thuật ẩm thực và nét đẹp truyền thống của dân tộc.</p>
+
+                <p>Lấy cảm hứng từ hoa sen – biểu tượng của sự thanh cao và thuần khiết, mỗi khoanh giò được tạo hình tỉ
+                    mỉ, sắc nét như một bông sen đang nở. Không chỉ đẹp mắt trong cách trình bày, giò lụa vẫn giữ trọn
+                    độ dai mềm tự nhiên, thơm ngọt vị thịt tươi tuyển chọn mỗi ngày và tuyệt đối không sử dụng hàn thế.
+                    Sản phẩm phù hợp cho mâm cỗ gia đình, lễ cưới hỏi, tiệc quan trọng hay làm quà biếu sang trọng, thể
+                    hiện sự tinh tế và đẳng cấp. Giò lụa hoa sen Phúc Minh không chỉ là món ăn, mà còn là dấu ấn sáng
+                    tạo, nâng tầm giá trị ẩm thực truyền thống Việt Nam.</p>
+
+                <div class="desc-images-grid">
+                    <img src="images/sanpham1.webp" alt="Mâm cỗ giò hoa sen 1">
+                    <img src="images/sanpham2.jpg" alt="Mâm cỗ giò hoa sen 2">
+                </div>
+
+                <p>Giò lụa hoa sen Phúc Minh là sản phẩm sáng tạo độc đáo, lần đầu tiên xuất hiện tại Việt Nam, kết hợp
+                    hài hòa giữa nghệ thuật ẩm thực và nét đẹp truyền thống của dân tộc. Lấy cảm hứng từ hoa sen – biểu
+                    tượng của sự thanh cao và thuần khiết, mỗi khoanh giò được tạo hình tỉ mỉ, sắc nét như một bông sen
+                    đang nở. Không chỉ đẹp mắt trong cách trình bày, giò lụa vẫn giữ trọn độ dai mềm tự nhiên, thơm ngọt
+                    vị thịt tươi tuyển chọn mỗi ngày và tuyệt đối không sử dụng hàn thế. Sản phẩm phù hợp cho mâm cỗ gia
+                    đình, lễ cưới hỏi, tiệc quan trọng hay làm quà biếu sang trọng, thể hiện sự tinh tế và đẳng cấp. Giò
+                    lụa hoa sen Phúc Minh không chỉ là món ăn, mà còn là dấu ấn sáng tạo, nâng tầm giá trị ẩm thực
+                    truyền thống Việt Nam.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- NÚT ĐI LÊN PHẦN MUA HÀNG -->
+    <div class="go-to-buy-wrap">
+        <a href="#product-detail-top" class="go-to-buy-btn">ĐI LÊN PHẦN MUA HÀNG <i class="fas fa-chevron-up"></i></a>
+    </div>
+
+    <!-- ĐÁNH GIÁ SẢN PHẨM -->
+    <div class="product-reviews-section">
+        <div class="container">
+            <div class="reviews-layout">
+                <!-- Cột trái: Tổng kết đánh giá -->
+                <div class="reviews-summary-col">
+                    <h2 class="reviews-main-title">ĐÁNH GIÁ SẢN PHẨM</h2>
+                    <div class="reviews-big-stars">
+                        <span class="big-rating-number">5</span>
+                        <div class="stars-wrap">
+                            <i class="fas fa-star" style="color: #f2b632;"></i>
+                            <i class="fas fa-star" style="color: #f2b632;"></i>
+                            <i class="fas fa-star" style="color: #f2b632;"></i>
+                            <i class="fas fa-star" style="color: #f2b632;"></i>
+                            <i class="fas fa-star" style="color: #f2b632;"></i>
+                        </div>
+                    </div>
+                    <p class="reviews-summary-text">Dựa trên 4 đánh giá đến từ khách hàng</p>
+
+                    <div class="rating-filter-section">
+                        <button class="filter-close-btn">&times;</button>
+                        <h4 class="filter-desktop-title">Lọc xếp hạng</h4>
+                        <div class="filter-radio-list">
+                            <label class="filter-radio-row">
+                                <input type="radio" name="review_filter" value="all" checked>
+                                <span class="custom-radio"></span>
+                                <span class="filter-text">Toàn bộ đánh giá</span>
+                            </label>
+                            
+                            <label class="filter-radio-row">
+                                <input type="radio" name="review_filter" value="5">
+                                <span class="custom-radio"></span>
+                                <span class="filter-number">5</span>
+                                <div class="filter-stars">
+                                    <i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star filled"></i>
+                                </div>
+                            </label>
+                            
+                            <label class="filter-radio-row">
+                                <input type="radio" name="review_filter" value="4">
+                                <span class="custom-radio"></span>
+                                <span class="filter-number">4</span>
+                                <div class="filter-stars">
+                                    <i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star empty"></i>
+                                </div>
+                            </label>
+                            
+                            <label class="filter-radio-row">
+                                <input type="radio" name="review_filter" value="3">
+                                <span class="custom-radio"></span>
+                                <span class="filter-number">3</span>
+                                <div class="filter-stars">
+                                    <i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star empty"></i><i class="fas fa-star empty"></i>
+                                </div>
+                            </label>
+                            
+                            <label class="filter-radio-row">
+                                <input type="radio" name="review_filter" value="2">
+                                <span class="custom-radio"></span>
+                                <span class="filter-number">2</span>
+                                <div class="filter-stars">
+                                    <i class="fas fa-star filled"></i><i class="fas fa-star filled"></i><i class="fas fa-star empty"></i><i class="fas fa-star empty"></i><i class="fas fa-star empty"></i>
+                                </div>
+                            </label>
+                            
+                            <label class="filter-radio-row">
+                                <input type="radio" name="review_filter" value="1">
+                                <span class="custom-radio"></span>
+                                <span class="filter-number">1</span>
+                                <div class="filter-stars">
+                                    <i class="fas fa-star filled"></i><i class="fas fa-star empty"></i><i class="fas fa-star empty"></i><i class="fas fa-star empty"></i><i class="fas fa-star empty"></i>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột phải: Danh sách đánh giá -->
+                <div class="reviews-list-col">
+                    <div class="reviews-list-header">
+                        <span>Hiển thị đánh giá 1-4</span>
+                        <div class="sort-select-wrap">
+                            <button class="mobile-filter-btn"><i class="fas fa-filter"></i> Lọc</button>
+                            <select class="sort-select">
+                                <option>Sắp xếp</option>
+                                <option>Mới nhất</option>
+                                <option>Cũ nhất</option>
+                                <option>Đánh giá cao</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Review 1 -->
+                    <div class="review-item" data-rating="5">
+                        <div class="review-meta">
+                            <span class="reviewer-name">Hải Lê</span>
+                            <span class="review-date">23/12/2025</span>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">Giò hoa sen nhìn rất sang, cắt ra đẹp mắt, ăn lại thơm ngon đúng vị
+                            truyền thống</p>
+                        <div class="review-tags">
+                            <span class="review-tag">Chăm sóc khách hàng tận tình</span>
+                            <span class="review-tag">Giao hàng nhanh</span>
+                            <span class="review-tag">Sản phẩm đẹp</span>
+                            <span class="review-tag">Ăn ngon</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-item" data-rating="5">
+                        <div class="review-meta">
+                            <span class="reviewer-name">Hoàng Giang</span>
+                            <span class="review-date">23/12/2025</span>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">Mua biếu mà ai cũng khen, vừa nghệ thuật vừa chất lượng. Rất hài lòng.
+                        </p>
+                        <div class="review-tags">
+                            <span class="review-tag">Chăm sóc khách hàng tận tình</span>
+                            <span class="review-tag">Giao hàng nhanh</span>
+                            <span class="review-tag">Sản phẩm đẹp</span>
+                            <span class="review-tag">Ăn ngon</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-item" data-rating="5">
+                        <div class="review-meta">
+                            <span class="reviewer-name">Bảo Anh</span>
+                            <span class="review-date">23/12/2025</span>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">Giò dai mềm tự nhiên, tạo hình hoa sen tinh xảo, bày mâm cỗ cực kỳ nổi
+                            bật.</p>
+                        <div class="review-tags">
+                            <span class="review-tag">Chăm sóc khách hàng tận tình</span>
+                            <span class="review-tag">Giao hàng nhanh</span>
+                            <span class="review-tag">Sản phẩm đẹp</span>
+                            <span class="review-tag">Ăn ngon</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 4 -->
+                    <div class="review-item" data-rating="5">
+                        <div class="review-meta">
+                            <span class="reviewer-name">Hải Đăng</span>
+                            <span class="review-date">23/12/2025</span>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">Đóng gói cẩn thận, sản phẩm đẹp và ngon hơn mong đợi. Sẽ ủng hộ tiếp.</p>
+                        <div class="review-tags">
+                            <span class="review-tag">Chăm sóc khách hàng tận tình</span>
+                            <span class="review-tag">Giao hàng nhanh</span>
+                            <span class="review-tag">Sản phẩm đẹp</span>
+                            <span class="review-tag">Ăn ngon</span>
+                        </div>
+                    </div>
+
+                    <!-- Nút hiển thị thêm -->
+                    <div class="show-more-wrap">
+                        <button class="show-more-btn">Hiển thị thêm <i class="fas fa-chevron-down"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SẢN PHẨM CÙNG DANH MỤC -->
+    <section class="product-section alt" id="rel-products">
+        <div class="container">
+            <h2 class="section-title">SẢN PHẨM CÙNG DANH MỤC</h2>
+            <div style="text-align: center; margin-top: -20px; margin-bottom: 30px;"><img
+                    src="images/Line hoa van.png" style="height: 15px; filter: brightness(0) invert(1);"
+                    alt="divider"></div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="badge-top">TẶNG KÈM KIT TEST THỬ HÀN THE</div>
+                    <div class="product-img-wrap">
+                        <img src="images/sanphamD1.png" alt="Giò lụa hình hoa sen">
+                    </div>
+                    <div class="play-icon-wrap"><i class="fas fa-play play-icon-small"></i></div>
+                    <h3 class="product-title">GIÒ LỤA HÌNH HOA SEN</h3>
+                    <div class="product-price">130.000 đ</div>
+                    <p class="product-desc">Sản phẩm lần đầu tiên tại Việt Nam với tạo hình hoa sen, giò lụa được làm từ
+                        những thớ thịt tươi ngon của lợn mới trưởng thành, chất lượng cao nhất, kết hợp giữa truyền
+                        thống và nghệ thuật.</p>
+                    <button class="btn-add-cart"><i class="fas fa-plus"></i> Thêm giỏ hàng</button>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/sanpham1.webp" alt="Giò lụa hình hoa sen">
+                    </div>
+                    <div class="play-icon-wrap"><i class="fas fa-play play-icon-small"></i></div>
+                    <h3 class="product-title">GIÒ LỤA HÌNH HOA SEN</h3>
+                    <div class="product-price">130.000 đ</div>
+                    <p class="product-desc">Sản phẩm lần đầu tiên tại Việt Nam với tạo hình hoa sen, giò lụa được làm từ
+                        những thớ thịt tươi ngon của lợn mới trưởng thành, chất lượng cao nhất, kết hợp giữa truyền
+                        thống và nghệ thuật.</p>
+                    <button class="btn-add-cart"><i class="fas fa-plus"></i> Thêm giỏ hàng</button>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/sanpham2.jpg" alt="Giò lụa hình hoa sen">
+                    </div>
+                    <div class="play-icon-wrap"><i class="fas fa-play play-icon-small"></i></div>
+                    <h3 class="product-title">GIÒ LỤA HÌNH HOA SEN</h3>
+                    <div class="product-price">130.000 đ</div>
+                    <p class="product-desc">Sản phẩm lần đầu tiên tại Việt Nam với tạo hình hoa sen, giò lụa được làm từ
+                        những thớ thịt tươi ngon của lợn mới trưởng thành, chất lượng cao nhất, kết hợp giữa truyền
+                        thống và nghệ thuật.</p>
+                    <button class="btn-add-cart"><i class="fas fa-plus"></i> Thêm giỏ hàng</button>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/sanpham3.jpg" alt="Giò lụa hình hoa sen">
+                    </div>
+                    <div class="play-icon-wrap"><i class="fas fa-play play-icon-small"></i></div>
+                    <h3 class="product-title">GIÒ LỤA HÌNH HOA SEN</h3>
+                    <div class="product-price">130.000 đ</div>
+                    <p class="product-desc">Sản phẩm lần đầu tiên tại Việt Nam với tạo hình hoa sen, giò lụa được làm từ
+                        những thớ thịt tươi ngon của lợn mới trưởng thành, chất lượng cao nhất, kết hợp giữa truyền
+                        thống và nghệ thuật.</p>
+                    <button class="btn-add-cart"><i class="fas fa-plus"></i> Thêm giỏ hàng</button>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/sanpham4.webp" alt="Giò lụa hình hoa sen">
+                    </div>
+                    <div class="play-icon-wrap"><i class="fas fa-play play-icon-small"></i></div>
+                    <h3 class="product-title">GIÒ LỤA HÌNH HOA SEN</h3>
+                    <div class="product-price">130.000 đ</div>
+                    <p class="product-desc">Sản phẩm lần đầu tiên tại Việt Nam với tạo hình hoa sen, giò lụa được làm từ
+                        những thớ thịt tươi ngon của lợn mới trưởng thành, chất lượng cao nhất, kết hợp giữa truyền
+                        thống và nghệ thuật.</p>
+                    <button class="btn-add-cart"><i class="fas fa-plus"></i> Thêm giỏ hàng</button>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/sanphamD1.png" alt="Giò lụa hình hoa sen">
+                    </div>
+                    <div class="play-icon-wrap"><i class="fas fa-play play-icon-small"></i></div>
+                    <h3 class="product-title">GIÒ LỤA HÌNH HOA SEN</h3>
+                    <div class="product-price">130.000 đ</div>
+                    <p class="product-desc">Sản phẩm lần đầu tiên tại Việt Nam với tạo hình hoa sen, giò lụa được làm từ
+                        những thớ thịt tươi ngon của lợn mới trưởng thành, chất lượng cao nhất, kết hợp giữa truyền
+                        thống và nghệ thuật.</p>
+                    <button class="btn-add-cart"><i class="fas fa-plus"></i> Thêm giỏ hàng</button>
+                </div>
+            </div>
+
+            <div class="view-all-wrap">
+                <a href="sanpham.html" class="btn-view-all" style="background-color: var(--gold);">Xem thêm <i
+                        class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SẢN PHẨM ĐÃ XEM -->
+    <div class="viewed-products-section">
+        <div class="container">
+            <div class="viewed-wrapper">
+                <div class="viewed-title-col">
+                    <h3>SẢN PHẨM<br>ĐÃ XEM</h3>
+                    <div class="viewed-dots">
+                        <span class="view-dot active"></span>
+                        <span class="view-dot"></span>
+                        <span class="view-dot"></span>
+                        <span class="view-dot"></span>
+                    </div>
+                </div>
+                <div class="viewed-slider-col">
+                    <button class="viewed-prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="viewed-slider" id="viewedSlider">
+                        <!-- Item 1 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanphamD1.png" alt="Giò hoa sen">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Giò lụa hình hoa sen</h4>
+                                    <div class="price">130.000 <u>đ</u></div>
+                                    <button class="cart-btn-small"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Item 2 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanpham1.webp" alt="Giò lụa">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Giò lụa truyền thống</h4>
+                                    <div class="price">95.000 <u>đ</u></div>
+                                    <button class="cart-btn-small active-btn"><i
+                                            class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Item 3 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanpham2.jpg" alt="Chả quế">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Chả quế thượng hạng</h4>
+                                    <div class="price">120.000 <u>đ</u></div>
+                                    <button class="cart-btn-small"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Item 4 -->
+                        <div>
+                            <div class="suggest-card">
+                                <div class="product-img-wrap">
+                                    <img src="images/sanpham3.jpg" alt="Nem chua">
+                                </div>
+                                <div class="suggest-info">
+                                    <h4>Nem chua Thanh Hoá</h4>
+                                    <div class="price">85.000 <u>đ</u></div>
+                                    <button class="cart-btn-small"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="viewed-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PHÚC MINH FOOD CAM KẾT (Tương tự trang chủ) -->
+    <section class="guarantees" id="cam-ket">
+        <div class="container">
+            <h2 class="guarantee-title">PHÚC MINH FOOD CAM KẾT <img src="images/tichv1.png" alt="check" class="guarantee-title-img"></h2>
+            <div class="guarantees-grid">
+                <div class="guarantee-item">
+                    <i class="fas fa-check-circle top-right-check"></i>
+                    <div class="guarantee-icon"><img src="images/camket1.png" alt="An toàn" class="g-img"></div>
+                    <div class="guarantee-text">
+                        <h4>An Toàn Tuyệt Đối</h4>
+                        <p>Tuân thủ quy trình chế biến nghiêm ngặt, đảm bảo vệ sinh và chất lượng trong từng sản phẩm.
+                        </p>
+                    </div>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fas fa-check-circle top-right-check"></i>
+                    <div class="guarantee-icon"><img src="images/camket2.png" alt="Không hàn the" class="g-img"></div>
+                    <div class="guarantee-text">
+                        <h4>Không Hàn The</h4>
+                        <p>Tuyệt đối không sử dụng hàn the hay phụ gia độc hại, giữ trọn độ dai ngon tự nhiên.</p>
+                    </div>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fas fa-check-circle top-right-check"></i>
+                    <div class="guarantee-icon"><img src="images/camket3.png" alt="Thịt tươi" class="g-img"></div>
+                    <div class="guarantee-text">
+                        <h4>Thịt Tươi Mỗi Ngày</h4>
+                        <p>Chế biến từ thịt tươi mới mỗi ngày, chọn lọc kỹ lưỡng để đảm bảo hương vị đậm đà.</p>
+                    </div>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fas fa-check-circle top-right-check"></i>
+                    <div class="guarantee-icon"><img src="images/camket5.png" alt="Nguồn gốc" class="g-img"></div>
+                    <div class="guarantee-text">
+                        <h4>Nguồn Gốc Minh Bạch</h4>
+                        <p>Nguyên liệu có xuất xứ đảm bảo, quy trình sản xuất rõ ràng, giúp khách hàng hoàn toàn yên
+                            tâm.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+        <footer class="footer" id="footer">
+        
+        
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo-text">
+                    <img src="images/lgogo_footer.png" alt="Phúc Minh Food">
+                </div>
+                <p>Địa chỉ: 35 ngõ 205 phố Lương Thế Vinh Thanh Xuân, Hà Nội</p>
+                <p>Tel: 097 456 9669</p>
+                <p>Mail: contact@phucminhfood.vn</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>SẢN PHẨM</h4>
+                    <ul class="footer-col-body">
+                        <li><a href="sanpham.html">Giò chả nghệ thuật</a></li>
+                        <li><a href="sanpham.html">Set tuyển chọn</a></li>
+                        <li><a href="sanpham.html">Giò chả truyền thống</a></li>
+                        <li><a href="sanpham.html">Các loại nem</a></li>
+                        <li><a href="sanpham.html">Món ăn truyền thống</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>CHÍNH SÁCH</h4>
+                    <ul class="footer-col-body">
+                        <li><a href="#">Chính sách thanh toán</a></li>
+                        <li><a href="#">Chính sách vận chuyển hàng</a></li>
+                        <li><a href="#">Hỗ trợ khách hàng</a></li>
+                        <li><a href="#">Thông tin tuyển dụng</a></li>
+                        <li><a href="#">Bảng giá sản phẩm</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>TÀI KHOẢN</h4>
+                    <ul class="footer-col-body">
+                        <li><a href="taotaikhoan.html">Đăng ký</a></li>
+                        <li><a href="taotaikhoan.html">Đăng nhập</a></li>
+                        <li><a href="giohang.html">Giỏ hàng</a></li>
+                        <li><a href="#">Thành viên</a></li>
+                        <li><a href="tintuc.html">Tin tức</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>HƯỚNG DẪN</h4>
+                    <ul class="footer-col-body">
+                        <li><a href="#">Hướng dẫn mua hàng</a></li>
+                        <li><a href="#">Hướng dẫn bảo quản</a></li>
+                        <li><a href="taotaikhoan.html">Đăng ký thành viên</a></li>
+                        <li><a href="lienhe.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-social">
+                <div class="fb-widget-container">
+                    <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fphucminhfood&tabs=timeline&width=280&height=200&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" 
+                        width="280" height="200" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                </div>
+            </div>
+        </div>
+        </div>
+
+            <div class="footer-social">
+                 <!-- Removed redundant broken facebook image -->
+            </div>
+        </div>
+
+            <div class="footer-social">
+                <div class="fb-widget">
+                    <img src="images/facebook-widget.png" alt="Phúc Minh Food Fanpage" style="width:100%;">
+                </div>
+            </div>
+        </div>
+
+            <div class="footer-social">
+                <div class="fb-widget">
+                    <img src="images/facebook-widget.png" alt="Phúc Minh Food Fanpage" style="width:100%;">
+                </div>
+            </div>
+        </div>
+
+                <div class="footer-bottom-bar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="f-social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <div class="footer-copyright">
+                © 2020 Phúc Minh Food
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- CART POPUP -->
+    <div class="cp-popup-overlay" id="cpPopupOverlay"></div>
+    <div class="cp-popup" id="cpPopup">
+        <!-- Main Cart View -->
+        <div class="cp-view-main" id="cpViewMain">
+            <div class="cp-header">
+                <div class="cp-header-left">
+                    <img src="images/icongiohang.png" alt="Giỏ hàng" class="cp-header-icon">
+                    <h3>Giỏ hàng <span>(6)</span></h3>
+                </div>
+                <button class="cp-close-btn" id="cpCloseBtn"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="cp-items">
+                <!-- Item 1 -->
+                <div class="cp-item-card">
+                    <div class="cp-item-img">
+                        <img src="images/sanphamD1.png" alt="Giò lụa hình hoa sen">
+                    </div>
+                    <div class="cp-item-info">
+                        <h4>Giò lụa hình hoa sen</h4>
+                        <div class="cp-item-price">130.000 đ</div>
+                        <div class="cp-item-weight">Trọng lượng <strong>280g</strong></div>
+                        <div class="cp-item-controls">
+                            <div class="cp-qty-row">
+                                <span>Số lượng</span>
+                                <div class="cp-qty-selector">
+                                    <button class="cp-qty-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="text" value="1" readonly>
+                                    <button class="cp-qty-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <button class="cp-item-remove"><i class="far fa-trash-alt"></i> Xóa</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="cp-item-card">
+                    <div class="cp-item-img">
+                        <img src="images/sanpham2.jpg" alt="Chả sụn chiên">
+                    </div>
+                    <div class="cp-item-info">
+                        <h4>Chả mộc hình hoa sen</h4>
+                        <div class="cp-item-price">130.000 đ</div>
+                        <div class="cp-item-weight">Trọng lượng <strong>280g</strong></div>
+                        <div class="cp-item-controls">
+                            <div class="cp-qty-row">
+                                <span>Số lượng</span>
+                                <div class="cp-qty-selector">
+                                    <button class="cp-qty-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="text" value="2" readonly>
+                                    <button class="cp-qty-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <button class="cp-item-remove" style="color: #d1121c;"><i class="fas fa-trash-alt"></i> Xóa</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="cp-item-card">
+                    <div class="cp-item-img">
+                        <img src="images/sanphamD1.png" alt="Giò lụa hình hoa sen">
+                    </div>
+                    <div class="cp-item-info">
+                        <h4>Giò lụa hình hoa sen</h4>
+                        <div class="cp-item-price">130.000 đ</div>
+                        <div class="cp-item-weight">Trọng lượng <strong>280g</strong></div>
+                        <div class="cp-item-controls">
+                            <div class="cp-qty-row">
+                                <span>Số lượng</span>
+                                <div class="cp-qty-selector">
+                                    <button class="cp-qty-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="text" value="1" readonly>
+                                    <button class="cp-qty-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <button class="cp-item-remove"><i class="far fa-trash-alt"></i> Xóa</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="cp-item-card">
+                    <div class="cp-item-img">
+                        <img src="images/sanpham2.jpg" alt="Chả mộc hình hoa sen">
+                    </div>
+                    <div class="cp-item-info">
+                        <h4>Chả mộc hình hoa sen</h4>
+                        <div class="cp-item-price">130.000 đ</div>
+                        <div class="cp-item-weight">Trọng lượng <strong>280g</strong></div>
+                        <div class="cp-item-controls">
+                            <div class="cp-qty-row">
+                                <span>Số lượng</span>
+                                <div class="cp-qty-selector">
+                                    <button class="cp-qty-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="text" value="2" readonly>
+                                    <button class="cp-qty-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <button class="cp-item-remove"><i class="far fa-trash-alt"></i> Xóa</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cp-footer">
+                <div class="cp-total-row">
+                    <span class="cp-total-label">Tổng cộng</span>
+                    <span class="cp-total-price">780.000<span class="cp-currency">đ</span></span>
+                </div>
+                <p class="cp-shipping-note">Phí vận chuyển sẽ được tính khi thanh toán</p>
+                
+                <div class="cp-note-trigger" id="cpNoteToggle">
+                    <i class="far fa-edit"></i> <span>Thêm ghi chú</span>
+                </div>
+
+                <div class="cp-actions">
+                    <a href="giohang.html" class="cp-btn cp-btn-secondary">XEM GIỎ HÀNG</a>
+                    <a href="#" class="cp-btn cp-btn-primary">THANH TOÁN</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Note View -->
+        <div class="cp-view-note" id="cpViewNote" style="display: none;">
+            <div class="cp-header">
+                <div class="cp-header-left">
+                    <i class="far fa-edit"></i>
+                    <h3>Ghi chú đơn</h3>
+                </div>
+                <button class="cp-close-btn" id="cpCloseNoteBtn"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <div class="cp-note-content">
+                <textarea placeholder="Gửi trong ngày 28/2 trong giờ hành chính."></textarea>
+            </div>
+
+            <div class="cp-note-footer">
+                <button class="cp-btn cp-btn-primary" id="cpSaveNoteBtn">LƯU GHI CHÚ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPT FOR SLIDER & LIGHTBOX -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            // ===== MOBILE MENU =====
+            $('.mobile-menu-toggle, .mobile-floating-btn').on('click', function (e) {
+                e.preventDefault();
+                $('#mobile-menu').addClass('active');
+                $('body').css('overflow', 'hidden');
+            });
+            $('#mobile-menu-close').on('click', function () {
+                $('#mobile-menu').removeClass('active');
+                $('body').css('overflow', '');
+            });
+
+            // ===== QUANTITY BUTTONS =====
+            $('.qty-btn .fa-plus').parent().click(function () {
+                var input = $(this).siblings('.qty-input');
+                input.val(parseInt(input.val()) + 1);
+            });
+            $('.qty-btn .fa-minus').parent().click(function () {
+                var input = $(this).siblings('.qty-input');
+                var val = parseInt(input.val());
+                if (val > 1) input.val(val - 1);
+            });
+
+            // ===== GALLERY SYSTEM =====
+            var $thumbs = $('#pd-thumbs .thumb-item');
+            var totalImages = $thumbs.length;
+            var currentIndex = 0;
+
+            function updateGallery(idx) {
+                currentIndex = idx;
+                $thumbs.removeClass('active').eq(idx).addClass('active');
+                var src = $thumbs.eq(idx).find('img').attr('src');
+                $('#main-img-display').attr('src', src);
+                $('#main-img-link').attr('href', src);
+                $('.pd-img-count').text((idx + 1) + '/' + totalImages);
+            }
+
+            $thumbs.click(function () { updateGallery($(this).index()); });
+
+            $('.pd-main-image-wrap .nav-arrow.right').click(function (e) {
+                e.preventDefault(); e.stopPropagation();
+                updateGallery((currentIndex + 1) % totalImages);
+            });
+            $('.pd-main-image-wrap .nav-arrow.left').click(function (e) {
+                e.preventDefault(); e.stopPropagation();
+                updateGallery((currentIndex - 1 + totalImages) % totalImages);
+            });
+
+            // ===== CLICK ẢNH ĐỂ PHÓNG TO (Custom Lightbox) =====
+            $('#main-img-link').on('click', function (e) {
+                e.preventDefault();
+                openLightbox(currentIndex);
+            });
+
+            function openLightbox(startIdx) {
+                var idx = startIdx;
+                var src = $thumbs.eq(idx).find('img').attr('src');
+                var $ov = $('<div class="img-zoom-overlay">' +
+                    '<div class="img-zoom-close"><i class="fas fa-times"></i></div>' +
+                    '<button class="img-zoom-prev"><i class="fas fa-chevron-left"></i></button>' +
+                    '<img src="' + src + '" class="img-zoom-full">' +
+                    '<button class="img-zoom-next"><i class="fas fa-chevron-right"></i></button>' +
+                    '<div class="img-zoom-counter">' + (idx + 1) + ' / ' + totalImages + '</div>' +
+                    '</div>').appendTo('body');
+                $('body').css('overflow', 'hidden');
+                setTimeout(function () { $ov.addClass('active'); }, 20);
+
+                function closeLB() {
+                    $ov.removeClass('active');
+                    setTimeout(function () { $ov.remove(); $('body').css('overflow', ''); }, 300);
+                    $(document).off('keydown.lightbox');
+                }
+                function navLB(dir) {
+                    idx = (idx + dir + totalImages) % totalImages;
+                    var s = $thumbs.eq(idx).find('img').attr('src');
+                    $ov.find('.img-zoom-full').attr('src', s);
+                    $ov.find('.img-zoom-counter').text((idx + 1) + ' / ' + totalImages);
+                    updateGallery(idx);
+                }
+
+                $ov.find('.img-zoom-close').on('click', closeLB);
+                $ov.on('click', function (ev) { if ($(ev.target).hasClass('img-zoom-overlay')) closeLB(); });
+                $ov.find('.img-zoom-prev').on('click', function () { navLB(-1); });
+                $ov.find('.img-zoom-next').on('click', function () { navLB(1); });
+                $(document).on('keydown.lightbox', function (ev) {
+                    if (ev.key === 'Escape') closeLB();
+                    if (ev.key === 'ArrowRight') navLB(1);
+                    if (ev.key === 'ArrowLeft') navLB(-1);
+                });
+            }
+
+            // ===== SUGGESTED SLIDER (Slick) =====
+            if ($('#suggestedSlider').length) {
+                $('#suggestedSlider').slick({
+                    slidesToShow: 3,
+                    slidesToScroll: 1,
+                    arrows: true,
+                    dots: true,
+                    prevArrow: $('.suggest-prev'),
+                    nextArrow: $('.suggest-next'),
+                    infinite: true,
+                    autoplay: true,
+                    autoplaySpeed: 3000,
+                    responsive: [
+                        { breakpoint: 992, settings: { slidesToShow: 2 } },
+                        { breakpoint: 600, settings: { slidesToShow: 1 } }
+                    ]
+                });
+            }
+
+            // ===== VIEWED PRODUCTS SLIDER (Slick) =====
+            if ($('#viewedSlider').length) {
+                var $viewedSlider = $('#viewedSlider');
+                $viewedSlider.on('init afterChange', function(event, slick, currentSlide){
+                    var i = (currentSlide ? currentSlide : 0);
+                    var totalDots = $('.view-dot').length;
+                    if(totalDots > 0) {
+                        $('.view-dot').removeClass('active');
+                        $('.view-dot').eq(i % totalDots).addClass('active');
+                    }
+                });
+                
+                $viewedSlider.slick({
+                    slidesToShow: 3,
+                    slidesToScroll: 1,
+                    arrows: true,
+                    dots: true, // Hiển thị slick dots
+                    prevArrow: $('.viewed-prev'),
+                    nextArrow: $('.viewed-next'),
+                    infinite: true,
+                    responsive: [
+                        { breakpoint: 1200, settings: { slidesToShow: 2 } },
+                        { breakpoint: 768, settings: { slidesToShow: 1 } }
+                    ]
+                });
+                
+                $('.view-dot').on('click', function() {
+                    var index = $(this).index();
+                    $viewedSlider.slick('slickGoTo', index);
+                });
+            }
+
+            // ===== SMOOTH SCROLL - ĐI LÊN PHẦN MUA HÀNG =====
+            $('.go-to-buy-btn').on('click', function (e) {
+                e.preventDefault();
+                $('html, body').animate({
+                    scrollTop: $('#product-detail-top').offset().top - 20
+                }, 800, 'swing');
+            });
+
+            // ===== HIỂN THỊ THÊM ĐÁNH GIÁ =====
+            var moreReviews = [
+                {
+                    name: 'Minh Tú', date: '20/12/2025', stars: 5,
+                    text: 'Lần đầu mua giò hình hoa sen, ai cũng trầm trồ khen đẹp. Vị rất ngon, thơm, dai vừa phải.',
+                    tags: ['Chăm sóc khách hàng tận tình', 'Sản phẩm đẹp', 'Ăn ngon']
+                },
+                {
+                    name: 'Thanh Hằng', date: '18/12/2025', stars: 5,
+                    text: 'Ship nhanh, đóng gói kĩ lưỡng. Giò cắt ra đẹp, bày mâm cỗ rất bắt mắt. Sẽ quay lại.',
+                    tags: ['Giao hàng nhanh', 'Sản phẩm đẹp', 'Ăn ngon']
+                },
+                {
+                    name: 'Văn Đức', date: '15/12/2025', stars: 4,
+                    text: 'Giò ngon, an toàn không hàn the. Tặng kèm kit thử rất hay, yên tâm cho gia đình ăn.',
+                    tags: ['Chăm sóc khách hàng tận tình', 'Ăn ngon']
+                },
+                {
+                    name: 'Thu Phương', date: '12/12/2025', stars: 5,
+                    text: 'Mua biếu sếp, được khen nức nở. Sản phẩm vừa đẹp vừa ngon, rất xứng đáng với giá tiền.',
+                    tags: ['Sản phẩm đẹp', 'Giao hàng nhanh', 'Ăn ngon']
+                }
+            ];
+            var rvPage = 0;
+
+            $('.show-more-btn').on('click', function () {
+                var items = moreReviews.slice(rvPage * 2, rvPage * 2 + 2);
+                if (!items.length) {
+                    $(this).html('Đã hiển thị tất cả').prop('disabled', true).css('opacity', '0.5');
+                    return;
+                }
+                var $wrap = $('.show-more-wrap');
+                $.each(items, function (i, r) {
+                    var sh = ''; for (var s = 0; s < 5; s++) sh += '<i class="fa' + (s < r.stars ? 's' : 'r') + ' fa-star"></i>';
+                    var th = ''; $.each(r.tags, function (j, t) { th += '<span class="review-tag">' + t + '</span>'; });
+                    $('<div class="review-item" data-rating="' + r.stars + '" style="display:none">' +
+                        '<div class="review-meta"><span class="reviewer-name">' + r.name + '</span><span class="review-date">' + r.date + '</span></div>' +
+                        '<div class="review-stars">' + sh + '</div>' +
+                        '<p class="review-text">' + r.text + '</p>' +
+                        '<div class="review-tags">' + th + '</div></div>').insertBefore($wrap).slideDown(400);
+                });
+                rvPage++;
+                var shown = Math.min(4 + rvPage * 2, 4 + moreReviews.length);
+                $('.reviews-list-header span').text('Hiển thị đánh giá 1-' + shown);
+                if (rvPage * 2 >= moreReviews.length)
+                    $(this).html('Đã hiển thị tất cả').prop('disabled', true).css('opacity', '0.5');
+            });
+
+            // ===== JQUERY KHỚP BỘ LỌC ĐÁNH GIÁ =====
+            $('input[name="review_filter"]').on('change', function() {
+                var selectedG = $(this).val();
+                $('.no-reviews-msg').remove(); // Xóa báo cáo cũ
+                
+                if(selectedG === 'all') {
+                    // Hiển thị tất cả
+                    $('.review-item').fadeIn(400);
+                    $('.show-more-wrap').show();
+                } else {
+                    // Lọc theo số sao
+                    $('.review-item').hide();
+                    var $matched = $('.review-item[data-rating="' + selectedG + '"]');
+                    if ($matched.length > 0) {
+                        $matched.fadeIn(400);
+                    } else {
+                        $('.reviews-list-col').append('<div class="no-reviews-msg" style="text-align:center; padding: 40px 0; color:#777; font-size: 16px;">Không có đánh giá nào phù hợp với bộ lọc này.</div>');
+                    }
+                    $('.show-more-wrap').hide(); // Tạm tắt nút Xem thêm
+                }
+            });
+
+            // ===== JQUERY MỞ/ĐÓNG POPUP FILTER TRÊN MOBILE =====
+            $('.mobile-filter-btn').on('click', function(e) {
+                e.preventDefault();
+                $('.rating-filter-section').addClass('show');
+            });
+
+            $('.filter-close-btn').on('click', function(e) {
+                e.preventDefault();
+                $('.rating-filter-section').removeClass('show');
+            });
+
+            // ===== FOOTER ACCORDION (MOBILE) =====
+            $('.footer-col-header').on('click', function () {
+                if ($(window).width() <= 768) {
+                    var $body = $(this).next('.footer-col-body');
+                    var $icon = $(this).find('i');
+                    $('.footer-col-body').not($body).slideUp(300);
+                    $('.footer-col-header i').not($icon).removeClass('fa-chevron-down').addClass('fa-chevron-right');
+                    $body.slideToggle(300);
+                    $icon.toggleClass('fa-chevron-right fa-chevron-down');
+                }
+            });
+
+            // ===== CART POPUP LOGIC (NEW) =====
+            function openCartPopup(e) {
+                if (e) e.preventDefault();
+                $('#cpPopupOverlay').fadeIn(300);
+                $('#cpPopup').addClass('open');
+                $('body').css('overflow', 'hidden');
+            }
+
+            function closeCartPopup() {
+                $('#cpPopupOverlay').fadeOut(300);
+                $('#cpPopup').removeClass('open');
+                $('body').css('overflow', '');
+                // Reset to main view after a delay
+                setTimeout(function() {
+                    $('#cpViewNote').hide();
+                    $('#cpViewMain').show();
+                }, 400);
+            }
+
+            // Bind open events
+            $('.cart-menu-item, .mobile-cart-btn, .pd-add-to-cart-large, .btn-add-cart, .cart-btn-small').on('click', function (e) {
+                openCartPopup(e);
+            });
+
+            // Bind close events
+            $('#cpCloseBtn, #cpPopupOverlay, #cpCloseNoteBtn').on('click', function () {
+                closeCartPopup();
+            });
+
+            // Note toggle
+            $('#cpNoteToggle').on('click', function () {
+                $('#cpViewMain').fadeOut(200, function() {
+                    $('#cpViewNote').fadeIn(200);
+                });
+            });
+
+            $('#cpSaveNoteBtn').on('click', function() {
+                // Logic to save note (simulate)
+                $('#cpViewNote').fadeOut(200, function() {
+                    $('#cpViewMain').fadeIn(200);
+                });
+            });
+
+            // Small Qty Buttons in Cart Popup
+            $(document).on('click', '.cp-qty-btn.plus', function () {
+                var input = $(this).siblings('input');
+                input.val(parseInt(input.val()) + 1);
+            });
+            $(document).on('click', '.cp-qty-btn.minus', function () {
+                var input = $(this).siblings('input');
+                var val = parseInt(input.val());
+                if (val > 1) input.val(val - 1);
+            });
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

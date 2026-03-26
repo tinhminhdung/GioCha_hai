@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phúc Minh Food - Tài Khoản</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+        <!-- HERO SECTION VỚI SLIDER BÊN DƯỚI -->
+    <div class="hero-section short-hero">
+        <div class="hero-slider" style="display: none;">
+            <div class="slide" style="background-image: url('images/banner.png');"></div>
+        </div>
+        <!-- OVERLAY HEADER -->
+        <header class="header">
+            <!-- Mobile Header Top Bar -->
+            <div class="mobile-header">
+                <div class="mobile-logo-wrap">
+                    <a href="index.html"><img src="images/logo.png" alt="Phúc Minh Food" class="main-logo-mobile"></a>
+                </div>
+                <div class="mobile-actions">
+                    <a href="giohang.html" class="mobile-cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="mobile-cart-badge">2</span>
+                    </a>
+                    <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+
+            <!-- Desktop TOP BAR -->
+            <div class="top-bar desktop-only">
+                <div class="container top-bar-flex">
+                    <div class="top-links">
+                        <a href="taotaikhoan.html">Đăng nhập</a> | <a href="taotaikhoan.html">Đăng ký</a>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOGO AREA (Bỏ nền đỏ) -->
+            <div class="logo-area desktop-only">
+                <div class="container" style="text-align: center;">
+                    <a href="index.html"><img src="images/logo.png" alt="Phúc Minh Food" class="main-logo"></a>
+                </div>
+            </div>
+        </header>
+    </div>
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <ul class="nav-links"><li><a href="index.html">TRANG CHỦ</a></li><li><a href="gioithieu.html">GIỚI THIỆU</a></li><li class="has-desktop-dropdown"><a href="sanpham.html">SẢN PHẨM <i class="fas fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a><ul class="nav-dropdown"><li><a href="sanpham.html">Giò chả nghệ thuật</a></li><li><a href="sanpham.html">Set tuyển chọn</a></li><li><a href="sanpham.html">Set mâm lễ</a></li><li><a href="sanpham.html">Giò chả truyền thống</a></li><li><a href="sanpham.html">Các loại nem</a></li><li><a href="sanpham.html">Món ăn truyền thống</a></li></ul></li><li><a href="hoptac.html">HỢP TÁC</a></li><li><a href="tintuc.html">TIN TỨC</a></li><li><a href="video.html">VIDEO</a></li><li><a href="lienhe.html">LIÊN HỆ</a></li></ul>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm sản phẩm...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <a href="giohang.html" class="cart-menu-item">
+                    <div class="cart-icon-wrapper">
+                        <i class="fas fa-shopping-cart cart-icon"></i>
+                        <span class="cart-badge">2</span>
+                    </div>
+                    <span class="cart-text">Giỏ hàng</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN ACCOUNT SECTION -->
+    <div class="account-page-wrapper">
+        <div class="account-container">
+            <h1 class="account-page-title">Tạo tài khoản</h1>
+            <p class="account-page-desc">Vui lòng nhập thông tin của bạn bên dưới để tiếp tục. Nếu bạn đã có tài khoản,
+                vui lòng đăng nhập.</p>
+
+            <form class="account-form">
+                <div class="account-form-group">
+                    <input type="text" class="account-input" placeholder="Tên *">
+                </div>
+                <div class="account-form-group">
+                    <input type="text" class="account-input" placeholder="Họ *">
+                </div>
+                <div class="account-form-group">
+                    <input type="email" class="account-input" placeholder="Địa chỉ email *">
+                </div>
+                <div class="account-form-group">
+                    <input type="password" class="account-input" placeholder="Mật khẩu *">
+                    <span class="password-toggle"><i class="fas fa-eye"></i></span>
+                </div>
+
+                <button type="submit" class="btn-create-account">TẠO TÀI KHOẢN</button>
+
+                <div class="account-login-link">
+                    Bạn đã có tài khoản chưa? <a href="dangnhap.html">Đăng nhập</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+        <footer class="footer" id="footer">
+        
+        
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo-text">
+                    <img src="images/lgogo_footer.png" alt="Phúc Minh Food">
+                </div>
+                <p>Địa chỉ: 35 ngõ 205 phố Lương Thế Vinh Thanh Xuân, Hà Nội</p>
+                <p>Tel: 097 456 9669</p>
+                <p>Mail: contact@phucminhfood.vn</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>SẢN PHẨM</h4>
+                    <ul class="footer-col-body">
+                        <li><a href="sanpham.html">Giò chả nghệ thuật</a></li>
+                        <li><a href="sanpham.html">Set tuyển chọn</a></li>
+                        <li><a href="sanpham.html">Giò chả truyền thống</a></li>
+                        <li><a href="sanpham.html">Các loại nem</a></li>
+                        <li><a href="sanpham.html">Món ăn truyền thống</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>CHÍNH SÁCH</h4>
+                    <ul class="footer-col-body">
+                        <li><a href="#">Chính sách thanh toán</a></li>
+                        <li><a href="#">Chính sách vận chuyển hàng</a></li>
+                        <li><a href="#">Hỗ trợ khách hàng</a></li>
+                        <li><a href="#">Thông tin tuyển dụng</a></li>
+                        <li><a href="#">Bảng giá sản phẩm</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>TÀI KHOẢN</h4>
+                    <ul class="footer-col-body">
+                        <li><a href="taotaikhoan.html">Đăng ký</a></li>
+                        <li><a href="taotaikhoan.html">Đăng nhập</a></li>
+                        <li><a href="giohang.html">Giỏ hàng</a></li>
+                        <li><a href="#">Thành viên</a></li>
+                        <li><a href="tintuc.html">Tin tức</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>HƯỚNG DẪN</h4>
+                    <ul class="footer-col-body">
+                        <li><a href="#">Hướng dẫn mua hàng</a></li>
+                        <li><a href="#">Hướng dẫn bảo quản</a></li>
+                        <li><a href="taotaikhoan.html">Đăng ký thành viên</a></li>
+                        <li><a href="lienhe.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-social">
+                <div class="fb-widget-container">
+                    <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fphucminhfood&tabs=timeline&width=280&height=200&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" 
+                        width="280" height="200" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                </div>
+            </div>
+        </div>
+        </div>
+
+            <div class="footer-social">
+                 <!-- Removed redundant broken facebook image -->
+            </div>
+        </div>
+
+            <div class="footer-social">
+                <div class="fb-widget">
+                    <img src="images/facebook-widget.png" alt="Phúc Minh Food Fanpage" style="width:100%;">
+                </div>
+            </div>
+        </div>
+
+            <div class="footer-social">
+                <div class="fb-widget">
+                    <img src="images/facebook-widget.png" alt="Phúc Minh Food Fanpage" style="width:100%;">
+                </div>
+            </div>
+        </div>
+
+                <div class="footer-bottom-bar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="f-social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <div class="footer-copyright">
+                © 2020 Phúc Minh Food
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <div class="mobile-menu-header">
+                <img src="images/logo.png" alt="Logo" class="mobile-menu-logo">
+                <button class="mobile-menu-close" id="mobile-menu-close"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="mobile-auth-links">
+                <a href="taotaikhoan.html" class="btn-mobile-auth"><i class="fas fa-sign-in-alt"></i> Đăng nhập</a>
+                <a href="taotaikhoan.html" class="btn-mobile-auth btn-mobile-register"><i class="fas fa-user-plus"></i> Đăng ký</a>
+            </div>
+
+            <ul class="mobile-nav-list">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li class="has-dropdown">
+                    <a href="sanpham.html">Sản phẩm <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="sanpham.html">Giò chả nghệ thuật</a></li>
+                        <li><a href="sanpham.html">Set tuyển chọn</a></li>
+                        <li><a href="sanpham.html">Giò chả truyền thống</a></li>
+                        <li><a href="sanpham.html">Các loại nem</a></li>
+                    </ul>
+                </li>
+                <li><a href="hoptac.html">Hợp tác</a></li>
+                <li><a href="gioithieu.html">Giới thiệu</a></li>
+                <li><a href="tintuc.html">Tin tức</a></li>
+                <li><a href="video.html">Video</a></li>
+                <li><a href="lienhe.html">Liên hệ</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.mobile-menu-toggle, .mobile-floating-btn').on('click', function (e) {
+                e.preventDefault();
+                $('#mobile-menu').addClass('active');
+                $('body').css('overflow', 'hidden');
+            });
+
+            $('#mobile-menu-close').on('click', function () {
+                $('#mobile-menu').removeClass('active');
+                $('body').css('overflow', '');
+            });
+
+            $('.mobile-nav-list .has-dropdown > a').on('click', function (e) {
+                e.preventDefault();
+                $(this).toggleClass('open');
+                $(this).next('.mobile-dropdown-menu').slideToggle(300);
+            });
+
+            $('.password-toggle').on('click', function () {
+                const input = $(this).siblings('input');
+                if (input.attr('type') === 'password') {
+                    input.attr('type', 'text');
+                    $(this).find('i').removeClass('fa-eye').addClass('fa-eye-slash');
+                } else {
+                    input.attr('type', 'password');
+                    $(this).find('i').removeClass('fa-eye-slash').addClass('fa-eye');
+                }
+            });
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
